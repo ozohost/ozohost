@@ -4,6 +4,8 @@ OzoHost is a Lahore-based domain and web hosting provider for Pakistan. Register
 
 Every hosting plan includes a free .com domain, free SSL, unlimited SSD and bandwidth, and 24/7/365 support with same-day activation. Plans: Lite Rs 4,200/year, Standard Rs 5,500/year, Unlimited Pro Rs 7,000/year.
 
+Renewal pricing (fixed, no surprises): .com domain — Rs 2,100 for the first year, renewal Rs 2,000/year. .pk domain — Rs 3,600 for the first 2 years, renewal Rs 4,000/2 years. Hosting plans renew at the same yearly price (Lite Rs 4,200, Standard Rs 5,500, Unlimited Pro Rs 7,000). The free .com domain with hosting is for the first year; after that it renews at Rs 2,000/year. Renewal prices are fixed in rupees and always confirmed with you before renewing — your domain is never renewed at an unknown price.
+
 - Website: https://ozohost.com
 - .com domains: https://ozohost.com/com-domain
 - Hosting: https://ozohost.com/hosting
