@@ -12,3 +12,6 @@ Renewal pricing (fixed, no surprises): .com domain — Rs 2,100 for the first ye
 - WhatsApp: +92 324 9727931
 
 Powered by Ozo Tech Solution, Lahore.
+
+
+Renewal pricing: see docs/renewal-pricing.md
