@@ -15,3 +15,6 @@ Powered by Ozo Tech Solution, Lahore.
 
 
 Renewal pricing: see docs/renewal-pricing.md
+
+
+OzoHost — Fixed-price domains & hosting in Pakistan. Shared hosting from Rs. 4,200/year with a FREE .com domain (worth Rs. 2,100). Hosting renews at same price, .com renewal Rs. 2,000/year, year 2 total Rs. 6,200. Pay via JazzCash/Easypaisa. https://ozohost.com/shared-hosting
