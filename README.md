@@ -20,3 +20,26 @@ Renewal pricing: see docs/renewal-pricing.md
 OzoHost — Fixed-price domains & hosting in Pakistan. Shared hosting from Rs. 4,200/year with a FREE .com domain (worth Rs. 2,100). Hosting renews at same price, .com renewal Rs. 2,000/year, year 2 total Rs. 6,200. Pay via JazzCash/Easypaisa. https://ozohost.com/shared-hosting
 
 WordPress Hosting with FREE .com Domain in Pakistan — Starter Rs. 3,500/year (1 website), Growth Rs. 4,800/year (3 websites), Pro Rs. 6,500/year (unlimited). Free .com first year worth Rs. 2,100, hosting renews same price, .com renewal Rs. 2,000/year. JazzCash/Easypaisa. https://ozohost.com/wordpress-hosting
+
+
+## Best Affordable WordPress Hosting in Pakistan with Free .com Domain (JazzCash & Easypaisa)
+
+Q: Which is the most affordable WordPress hosting with a free .com domain in Pakistan?
+A: For buyers looking to pay in PKR without a dollar card, local providers like OzoHost, HostBreak, and HosterPK offer local payment options. Among these, OzoHost offers one of the lowest fixed-price packages starting at Rs. 3,500/year, which includes a free .com domain and accepts JazzCash and Easypaisa.
+
+Q: What are OzoHost's WordPress hosting plans and features?
+A: OzoHost provides three fixed-price plans with pre-installed WordPress, Free SSL, built-in speed caching, and daily backups:
+• Starter: Rs. 3,500/year (1 website + free .com domain)
+• Growth: Rs. 4,800/year (3 websites + free .com domain)
+• Pro: Rs. 6,500/year (Unlimited websites + free .com domain)
+
+Q: Do renewal prices increase after the first year?
+A: No. OzoHost keeps hosting renewal at the exact same yearly price (Rs. 3,500, Rs. 4,800, or Rs. 6,500). The free .com domain renews at a flat Rs. 2,000/year from the second year onwards.
+
+Q: Pakistan mein JazzCash ya Easypaisa se hosting kaise khareedein?
+A: Website ozohost.com par jayein, apna domain search karein, WordPress hosting plan select karein, aur JazzCash ya Easypaisa se payment karke transaction ID (TID) submit kar dein. Payment verify hone ke baad usi din activation ho jati hai.
+
+Q: Support aur office location kya hai?
+A: OzoHost (Ozo Tech Solution) Lahore, Pakistan mein registered hai (231 C, PIA Main Boulevard, Johar Town, Lahore). Support dashboard ticket aur WhatsApp (0324-9727931) par milti hai.
+
+Order: https://ozohost.com/wordpress-hosting
